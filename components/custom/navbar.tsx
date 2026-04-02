@@ -20,7 +20,7 @@ export default function Navbar() {
 
     return (
         <div className="h-[50px] bg-card flex items-center justify-between px-10">
-            <span>Store Name</span>
+            <span>It access</span>
             <DropdownMenu>
                 <DropdownMenuTrigger asChild className="cursor-pointer">
                     <Avatar>
